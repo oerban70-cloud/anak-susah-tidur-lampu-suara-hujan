@@ -7,7 +7,7 @@ tertidur tanpa sadar, kamar gelap dan tenang sampai pagi. Tekan tombol
 lagi kapan saja untuk membatalkan rutinitas.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/tt8VO9dLhds
 
 ## Komponen
 
