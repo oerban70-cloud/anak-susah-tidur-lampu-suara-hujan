@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://www.youtube.com/shorts/tt8VO9dLhds
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // Lampu Tidur Anak + Suara Hujan — ESP32 + DFPlayer Mini + LED hangat
 //
 // Cara kerja:
